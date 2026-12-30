@@ -1,0 +1,7 @@
+Id: BattlestateLibrary_7e0f2c1a-94b3-4a57-8d2e-3f6a51c8b9d4
+Name: Battlestate Games library integration
+Author: crowquillx
+Version: 1.0.0
+Module: BattlestateLibrary.dll
+Type: GameLibrary
+Icon: icon.png
